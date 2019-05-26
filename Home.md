@@ -27,4 +27,4 @@ ElegantLaTeX 项目组向致力于打造一系列美观、优雅、简便的模�
 8. 减少公式前后距离；
 9. \equote} 改为 \extrainfo，并且多行显示；
 10. 完善文档，增加致谢等部分。
-[新图片](image／star.pn)
+![新图片](image/star.png)
