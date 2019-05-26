@@ -1,46 +1,29 @@
 Welcome to the public wiki!
-# 上海海事大学
-## 海洋科学与工程学院
-### 水利工程
-#### 商船学院
-##### 船舶与海洋工程
-[Github](https://github.com)
-# 上海海事大学
-## 海洋科学与工程学院
-### 水利工程
-#### 商船学院
-##### 船舶与海洋工程
-![图片代替文字](图片地址)  //原图显示
- 
-![图片代替文字](图片地址=LenthxWidth) //设置高宽
+ElegantLaTeX 项目组向致力于打造一系列美观、优雅、简便的模板方便用户使用。目前由[ElegantNote](https://github.com/ElegantLaTeX/ElegantNote),[ElegantBook](https://github.com/ElegantLaTeX/ElegantBook),[ElegantPaper](https://github.com/ElegantLaTeX/ElegantPaper)组成，分别用于排版笔记，书籍和工作论文。强烈推荐使用最新正式版本！本文将介绍本模板的一些设置内容以及基本使用方法。如果您有其他问题，建议或者意见，欢迎在 Github 上给我们提交[issue](https://github.com/ElegantLaTeX/ElegantBook/issues)或者邮件联系我们。
 
-**要加粗的文字**
+我们的相关联系方式：
 
-_要斜体的文字_
+* 官网：[https://elegantlatex.org/](https://elegantlatex.org/)
+* Github 网址：[https://github.com/ElegantLaTeX/](https://github.com/ElegantLaTeX/)
+* CTAN 地址：[https://ctan.org/pkg/elegantbook](https://ctan.org/pkg/elegantbook)
+* 文档 Wiki：[https://github.com/ElegantLaTeX/ElegantBook/wiki](https://github.com/ElegantLaTeX/ElegantBook/wiki)
+* 下载地址：[正式发行版，最新版](https://github.com/ElegantLaTeX/ElegantBook/releases)
+*  微博：ElegantLaTeX
+* 微信公众号：ElegantLaTeX
+* 用户 QQ 群：692108391 
+* 邮件：[elegantlatex2e@gmail.com](elegantlatex2e@gmail.com)
 
-`代码写在这里`  单行
+## ElegantBook 更新说明
 
-```
-这里写代码      多行
-```
+此次更新主要涉及：
 
-* 无序列表
-1. 有序列表1
-有序列表2
-
-> 块引用
-*** 水平分割线
-
-这里是列示要换行的行末尾\
-这里是列示要换行的行末尾  (2个空格)
-最后一行不需要添加
-
-表格也是可以显示的，最方便的方法是到这个网址复制粘贴：http://www.tablesgenerator.com/
-
-<details>
-  <summary>这里是下拉</summary>
-  
-  这里是下拉内显示的内容，记得先空一行
-</details>
-
-![新图片](image／wz.jpg)
+1. 修复 \part| 命令；
+2. 增加 pad 模式；
+3. 增加 mtpro2 宏包选项支持；
+4. 修改参考文献默认为 numbers 格式；
+5. 增加章节介绍 introduction 环境；
+6. 增加章节习题 problemset 环境；
+7. 增加旁注，\elegantpar 命令（测试）；
+8. 减少公式前后距离；
+9. \equote} 改为 \extrainfo，并且多行显示；
+10. 完善文档，增加致谢等部分。
