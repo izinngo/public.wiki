@@ -39,16 +39,16 @@
     * [Lists](https://github.com/izinngo/public/wiki/Lists)
     * [Bibliography](https://github.com/izinngo/public/wiki/Bibliography)
     * [Preface](https://github.com/izinngo/public/wiki/Preface)
-    * [Device Mode Option](https://github.com/izinngo/public/wiki/Device Mode Option)
+    * [Device Mode Option](https://github.com/izinngo/public/wiki/DeviceModeOption)
     * [Base Hide Option](https://github.com/izinngo/public/wiki/BaseHideOption)
 * [Minimal Example](https://github.com/izinngo/public/wiki/MinimalExample)
 * [Problem Set](https://github.com/izinngo/public/wiki/ProblemSet)
 * Author
     * [Github](https://github.com/EthanDeng)
     * [Homepage](https://ddswhu.me/)
-* [User's Selected Works Plan](https://github.com/izinngo/public/wiki/User's Selected Works Plan)
-* [About Pull Request](https://github.com/izinngo/public/wiki/About Pull Request)
-* [Recruit Support Members](https://github.com/izinngo/public/wiki/Recruit Support Members)
+* [User's Selected Works Plan](https://github.com/izinngo/public/wiki/UserSelectedWorksPlan)
+* [About Pull Request](https://github.com/izinngo/public/wiki/AboutPullRequest)
+* [Recruit Support Members](https://github.com/izinngo/public/wiki/RecruitSupportMembers)
 * [Acknowledgement](https://github.com/izinngo/public/wiki/Acknowledgement)
 
 ## Links/相关链接
